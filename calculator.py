@@ -1,5 +1,7 @@
 """A small calculator with safe expression evaluation and a Tkinter UI."""
 
+"""这是个最棒的程序"""
+
 from __future__ import annotations
 
 import ast
